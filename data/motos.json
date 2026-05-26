@@ -1,0 +1,1550 @@
+[
+
+  {
+  "id": "mora-200-pro",
+  "name": "Mora 200 Pro",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/MOTO-300-pro.png",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "14 HP",
+    "trans": "5 vel."
+  },
+  "price": "S/ 5,800",
+  "monthly": "Desde S/ 193/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Motor Balanceado OHV",
+      "Cilindrada": "200cc 2 Válvulas",
+      "Velocidad Máxima": "120 km/H",
+      "Potencia Máxima": "14 Hp / 8000 RPM",
+      "Torque Máximo": "12 Nm / 7500 RPM",
+      "Transmisión": "5 Velocidades",
+      "Rendimiento": "20 km/L",
+      "Sistema de Arranque": "Eléctrico y pedal",
+      "Tanque": "12 L",
+      "Enfriamiento": "Refrigerante por aire"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Tambor",
+      "Llanta Delantera": "110/100-18",
+      "Llanta Posterior": "110/100-21"
+    },
+    "Dimensiones": {
+      "Largo": "2120 mm",
+      "Ancho": "840 mm",
+      "Alto": "1080 mm",
+      "Carga Útil": "145 kg",
+      "Peso Neto": "130 kg"
+    }
+  }
+},
+
+{
+  "id": "kt-200-tigger",
+  "name": "KT 200 TIGGER",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/kt_200_tigger_moto.png",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "20 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,200",
+  "monthly": "Desde S/ 207/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Motor con balanceador 4T OHC",
+      "Cilindrada": "200cc",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "20 Hp / 7500 RPM",
+      "Torque Máximo": "18 Nm / 7000 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "25 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras telescópicas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Tambor",
+      "Llanta Delantera": "90/90-17",
+      "Llanta Posterior": "110/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2000 mm",
+      "Ancho": "701 mm",
+      "Alto": "1114 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "136 kg"
+    }
+  }
+},
+{
+  "id": "kt-200-tigger-rojo",
+  "name": "KT 200 TIGGER",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/kt_200_tigger_rojo.jpg",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "20 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,200",
+  "monthly": "Desde S/ 207/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Motor con balanceador 4T OHC",
+      "Cilindrada": "200cc",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "20 Hp / 7500 RPM",
+      "Torque Máximo": "18 Nm / 7000 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "25 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras telescópicas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Tambor",
+      "Llanta Delantera": "90/90-17",
+      "Llanta Posterior": "110/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2000 mm",
+      "Ancho": "701 mm",
+      "Alto": "1114 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "136 kg"
+    }
+  }
+},
+
+{
+  "id": "kt-200-tigger-gris",
+  "name": "KT 200 TIGGER",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/kt_200_tigger_gris.png",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "20 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,200",
+  "monthly": "Desde S/ 207/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Motor con balanceador 4T OHC",
+      "Cilindrada": "200cc",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "20 Hp / 7500 RPM",
+      "Torque Máximo": "18 Nm / 7000 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "25 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras telescópicas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Tambor",
+      "Llanta Delantera": "90/90-17",
+      "Llanta Posterior": "110/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2000 mm",
+      "Ancho": "701 mm",
+      "Alto": "1114 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "136 kg"
+    }
+  }
+},
+
+{
+  "id": "adventure-300-4v-rojo",
+  "name": "ADVENTURE 300 4V",
+  "category": "Adventure",
+  "categoryFilter": "adventure",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/adventure_300_4V.jpg",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 8,500",
+  "monthly": "Desde S/ 283/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8500 RPM",
+      "Torque Máximo": "23 Nm / 6500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "20L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2100 mm",
+      "Ancho": "870 mm",
+      "Alto": "1400 mm",
+      "Carga Útil": "160 kg",
+      "Peso Neto": "144 kg"
+    }
+  }
+},
+
+{
+  "id": "adventure-300-4v-verde",
+  "name": "ADVENTURE 300 4V",
+  "category": "Adventure",
+  "categoryFilter": "adventure",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/adventure_200_verde.webp",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 8,500",
+  "monthly": "Desde S/ 283/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8500 RPM",
+      "Torque Máximo": "23 Nm / 6500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "20L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2100 mm",
+      "Ancho": "870 mm",
+      "Alto": "1400 mm",
+      "Carga Útil": "160 kg",
+      "Peso Neto": "144 kg"
+    }
+  }
+},
+
+{
+  "id": "200-xplorer-rojo",
+  "name": "200 XPLORER Rojo",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/200_xplorer_rojo (1).webp",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "16 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,800",
+  "monthly": "Desde S/ 227/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "200cc 2 Válvulas",
+      "Velocidad Máxima": "120 km/H",
+      "Potencia Máxima": "16 Hp / 8000 RPM",
+      "Torque Máximo": "14 Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "20 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aire"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Zapata",
+      "Llanta Delantera": "110/100-18",
+      "Llanta Posterior": "110/100-21"
+    },
+    "Dimensiones": {
+      "Largo": "2100 mm",
+      "Ancho": "870 mm",
+      "Alto": "1400 mm",
+      "Carga Útil": "160 kg",
+      "Peso Neto": "144 kg"
+    }
+  }
+},
+
+{
+  "id": "200-xplorer-gris-verde",
+  "name": "200 XPLORER Gris/Verde",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/200_xplorer_verde (1).webp",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "16 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,800",
+  "monthly": "Desde S/ 227/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "200cc 2 Válvulas",
+      "Velocidad Máxima": "120 km/H",
+      "Potencia Máxima": "16 Hp / 8000 RPM",
+      "Torque Máximo": "14 Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "20 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aire"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Zapata",
+      "Llanta Delantera": "110/100-18",
+      "Llanta Posterior": "110/100-21"
+    },
+    "Dimensiones": {
+      "Largo": "2100 mm",
+      "Ancho": "850 mm",
+      "Alto": "1400 mm",
+      "Carga Útil": "160 kg",
+      "Peso Neto": "144 kg"
+    }
+  }
+},
+
+{
+  "id": "200-xplorer-azul",
+  "name": "200 XPLORER Azul",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/200_xplorer_azul (1).webp",
+  "specs": {
+    "cc": "200 cc",
+    "hp": "16 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 6,800",
+  "monthly": "Desde S/ 227/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "200cc 2 Válvulas",
+      "Velocidad Máxima": "120 km/H",
+      "Potencia Máxima": "16 Hp / 8000 RPM",
+      "Torque Máximo": "14 Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "20 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "12L",
+      "Enfriamiento": "Refrigerante por aire"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Zapata",
+      "Llanta Delantera": "110/100-18",
+      "Llanta Posterior": "110/100-21"
+    },
+    "Dimensiones": {
+      "Largo": "2100 mm",
+      "Ancho": "850 mm",
+      "Alto": "1400 mm",
+      "Carga Útil": "160 kg",
+      "Peso Neto": "144 kg"
+    }
+  }
+},
+
+{
+  "id": "mora-300-4v-naranja",
+  "name": "MORA 300 4 VÁLVULAS Naranja",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/mora_300.webp",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 9,200",
+  "monthly": "Desde S/ 307/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8000 RPM",
+      "Torque Máximo": "22Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "14L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2060 mm",
+      "Ancho": "820 mm",
+      "Alto": "1160 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "132 kg"
+    }
+  }
+},
+{
+  "id": "mora-300-4v-amarillo",
+  "name": "MORA 300 4 VÁLVULAS Amarillo",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/mora_300_verde_ymas.webp",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 9,200",
+  "monthly": "Desde S/ 307/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8000 RPM",
+      "Torque Máximo": "22Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "14L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2060 mm",
+      "Ancho": "820 mm",
+      "Alto": "1160 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "132 kg"
+    }
+  }
+},
+
+{
+  "id": "mora-300-4v-azul",
+  "name": "MORA 300 4 VÁLVULAS AZUL",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/fb9ee4da-cdbf-49ce-b351-03ed09ed904c.webp",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 9,200",
+  "monthly": "Desde S/ 307/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8000 RPM",
+      "Torque Máximo": "22Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "14L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2060 mm",
+      "Ancho": "820 mm",
+      "Alto": "1160 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "132 kg"
+    }
+  }
+},
+{
+  "id": "mora-300-4v-gris-verde",
+  "name": "MORA 300 4 VÁLVULAS Gris/Verde",
+  "category": "Todo Terreno",
+  "categoryFilter": "todo-terreno",
+  "badges": [
+    {"text": "Nuevo", "class": "badge-red"}
+  ],
+  "image": "img/motos/MORA/mora_300_gris_verde.webp",
+  "specs": {
+    "cc": "300 cc",
+    "hp": "24.15 HP",
+    "trans": "6 vel."
+  },
+  "price": "S/ 9,200",
+  "monthly": "Desde S/ 307/mes",
+  "fichaTecnica": {
+    "Motor": {
+      "Tipo de Motor": "Monocilíndrico 4T OHC",
+      "Cilindrada": "300cc 4 Válvulas",
+      "Velocidad Máxima": "130 km/H",
+      "Potencia Máxima": "24.15Hp / 8000 RPM",
+      "Torque Máximo": "22Nm / 7500 RPM",
+      "Transmisión": "6 Velocidades",
+      "Rendimiento": "33 km/L",
+      "Sistema de Arranque": "Eléctrico",
+      "Tanque": "14L",
+      "Enfriamiento": "Refrigerante por aceite"
+    },
+    "Chasis": {
+      "Suspensión Delantera": "Barras invertidas",
+      "Suspensión Posterior": "Monoshok",
+      "Frenos (Del/Pos)": "Disco / Disco",
+      "Llanta Delantera": "110/90-17",
+      "Llanta Posterior": "130/80-17"
+    },
+    "Dimensiones": {
+      "Largo": "2060 mm",
+      "Ancho": "820 mm",
+      "Alto": "1160 mm",
+      "Carga Útil": "150 kg",
+      "Peso Neto": "132 kg"
+    }
+  }
+},
+
+{
+    "id": "mora-300-4v-blanco-rojo",
+    "name": "MORA 300 4 VÁLVULAS Blanco/Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/mora_3004v_ (1).webp",
+    "specs": {
+      "cc": "300 cc",
+      "hp": "24.15 HP",
+      "trans": "6 vel."
+    },
+    "price": "S/ 9,200",
+    "monthly": "Desde S/ 307/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "300cc 4 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "24.15Hp / 8000 RPM",
+        "Torque Máximo": "22Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "33 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060 mm",
+        "Ancho": "820 mm",
+        "Alto": "1160 mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "mora-300-4v-blanco-rojo-2",
+    "name": "MORA 300 4 VÁLVULAS Blanco/Rojo Sport",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/mora_300_rojo_sport.webp",
+    "specs": {
+      "cc": "300 cc",
+      "hp": "24.15 HP",
+      "trans": "6 vel."
+    },
+    "price": "S/ 9,200",
+    "monthly": "Desde S/ 307/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "300cc 4 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "24.15Hp / 8000 RPM",
+        "Torque Máximo": "22Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "33 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060 mm",
+        "Ancho": "820 mm",
+        "Alto": "1160 mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+   {
+    "id": "predator-250-4v-verde",
+    "name": "PREDATOR 250 4 VÁLVULAS verde",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/predator_250_4v.webp",
+    "specs": {
+      "cc": "250 cc",
+      "hp": "20 HP",
+      "trans": "6 vel."
+    },
+    "price": "S/ 8,500",
+    "monthly": "Desde S/ 283/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "20Hp / 8500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2100 mm",
+        "Ancho": "910 mm",
+        "Alto": "1350 mm",
+        "Carga Útil": "160 kg",
+        "Peso Neto": "144 kg"
+      }
+    }
+  },
+  {
+    "id": "predator-250-4v-rojo",
+    "name": "PREDATOR 250 4 VÁLVULAS Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/predaator_rojo.webp",
+    "specs": {
+      "cc": "250 cc",
+      "hp": "20 HP",
+      "trans": "6 vel."
+    },
+    "price": "S/ 8,500",
+    "monthly": "Desde S/ 283/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "20Hp / 8500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2100 mm",
+        "Ancho": "910 mm",
+        "Alto": "1350 mm",
+        "Carga Útil": "160 kg",
+        "Peso Neto": "144 kg"
+      }
+    }
+  },
+
+   {
+    "id": "predator-250-4v-armot-amarillo",
+    "name": "PREDATOR 250 4 VÁLVULAS Amarillo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/predator_amarillo.webp",
+    "specs": {
+      "cc": "250 cc",
+      "hp": "20 HP",
+      "trans": "6 vel."
+    },
+    "price": "S/ 8,500",
+    "monthly": "Desde S/ 283/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "20Hp / 8500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2100 mm",
+        "Ancho": "910 mm",
+        "Alto": "1350 mm",
+        "Carga Útil": "160 kg",
+        "Peso Neto": "144 kg"
+      }
+    }
+  },
+  {
+    "id": "bullet-200-at-armot-negro-verde",
+    "name": "BULLET 200 AT Negro/Verde",
+    "category": "Calle",
+    "categoryFilter": "calle",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/bullet_200_at_Verde.webp",
+    "specs": {
+      "cc": "200 cc",
+      "hp": "12 HP",
+      "trans": "5 vel."
+    },
+    "price": "S/ 5,800",
+    "monthly": "Desde S/ 193/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHV",
+        "Cilindrada": "200cc 2 válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "12 Hp / 7500 RPM",
+        "Torque Máximo": "8.5 Nm / 6000 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "25 km/L",
+        "Sistema de Arranque": "Eléctrico y pedal",
+        "Tanque": "3.7L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Doble amortiguador",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "90/90-18",
+        "Llanta Posterior": "100/90-18"
+      },
+      "Dimensiones": {
+        "Largo": "2010 mm",
+        "Ancho": "803 mm",
+        "Alto": "1030 mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+
+  {
+    "id": "bullet-200-at-armot-negro-rojo",
+    "name": "BULLET 200 AT Negro/Rojo",
+    "category": "Calle",
+    "categoryFilter": "calle",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/bullet_200_at_rojo.webp",
+    "specs": {
+      "cc": "200 cc",
+      "hp": "12 HP",
+      "trans": "5 vel."
+    },
+    "price": "S/ 5,800",
+    "monthly": "Desde S/ 193/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHV",
+        "Cilindrada": "200cc 2 válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "12 Hp / 7500 RPM",
+        "Torque Máximo": "8.5 Nm / 6000 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "25 km/L",
+        "Sistema de Arranque": "Eléctrico y pedal",
+        "Tanque": "3.7L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Doble amortiguador",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "90/90-18",
+        "Llanta Posterior": "100/90-18"
+      },
+      "Dimensiones": {
+        "Largo": "2010 mm",
+        "Ancho": "803 mm",
+        "Alto": "1030 mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "mora-300-pro-armot-negro-rojo",
+    "name": "MORA 300 PRO Negro/Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [
+      {"text": "Nuevo", "class": "badge-red"}
+    ],
+    "image": "img/motos/MORA/mor_300_pro_rojito.webp",
+    "specs": {
+      "cc": "300 cc",
+      "hp": "20 HP",
+      "trans": "5 vel."
+    },
+    "price": "S/ 9,500",
+    "monthly": "Desde S/ 317/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Motor Balanceado OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "20 Hp / 8000 RPM",
+        "Torque Máximo": "18 Nm / 7500 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "110/100-18",
+        "Llanta Posterior": "110/100-21"
+      },
+      "Dimensiones": {
+        "Largo": "2120 mm",
+        "Ancho": "840 mm",
+        "Alto": "1080 mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "mora-300-pro-rojo",
+    "name": "MORA 300 PRO Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/mora_300_pro.webp",
+    "specs": {"cc": "300 cc", "hp": "20 HP", "trans": "5 vel."},
+    "price": "S/ 9,500",
+    "monthly": "Desde S/ 317/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Motor Balanceado OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "20 Hp / 8000 RPM",
+        "Torque Máximo": "18 Nm / 7500 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "110/100-18",
+        "Llanta Posterior": "110/100-21"
+      },
+      "Dimensiones": {
+        "Largo": "2120mm",
+        "Ancho": "840mm",
+        "Alto": "1080mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "mora-300-pro-negro",
+    "name": "MORA 300 PRO Negro",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/mor_300_pro_Blanco.webp",
+    "specs": {"cc": "300 cc", "hp": "20 HP", "trans": "5 vel."},
+    "price": "S/ 9,500",
+    "monthly": "Desde S/ 317/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Motor Balanceado OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "20 Hp / 8000 RPM",
+        "Torque Máximo": "18 Nm / 7500 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "110/100-18",
+        "Llanta Posterior": "110/100-21"
+      },
+      "Dimensiones": {
+        "Largo": "2120mm",
+        "Ancho": "840mm",
+        "Alto": "1080mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "mora-200-negro-rojo",
+    "name": "MORA 200 Negro/Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/mora_200_rojo.webp",
+    "specs": {"cc": "200 cc", "hp": "14 HP", "trans": "5 vel."},
+    "price": "S/ 7,200",
+    "monthly": "Desde S/ 240/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Motor Balanceado OHV",
+        "Cilindrada": "200cc 2 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "14 Hp / 8000 RPM",
+        "Torque Máximo": "12Nm / 7500 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "20 km/L",
+        "Sistema de Arranque": "Eléctrico y pedal",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "110/100-18",
+        "Llanta Posterior": "110/100-21"
+      },
+      "Dimensiones": {
+        "Largo": "2120mm",
+        "Ancho": "840mm",
+        "Alto": "1080mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+
+  {
+    "id": "kt-250-xtremo-negro-rojo",
+    "name": "KT 250 XTREMO 4 VÁLVULAS Negro/Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/kt_250_xtreme_rojo.webp",
+    "specs": {"cc": "250 cc", "hp": "20 HP", "trans": "6 vel."},
+    "price": "S/ 8,800",
+    "monthly": "Desde S/ 293/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "20Hp / 7500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1180mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "kt-250-xtremo-negro-amarillo",
+    "name": "KT 250 XTREMO 4 VÁLVULAS Negro/Amarillo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/kt_250_amarillo.webp",
+    "specs": {"cc": "250 cc", "hp": "20 HP", "trans": "6 vel."},
+    "price": "S/ 8,800",
+    "monthly": "Desde S/ 293/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "20Hp / 7500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1180mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "scooter-125-rojo",
+    "name": "SCOOTER 125 Rojo",
+    "category": "Scooter",
+    "categoryFilter": "scooter",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/scooter_125.webp",
+    "specs": {"cc": "125 cc", "hp": "8.2 HP", "trans": "4 vel."},
+    "price": "S/ 4,200",
+    "monthly": "Desde S/ 140/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "125cc 2 válvulas",
+        "Velocidad Máxima": "100 km/H",
+        "Potencia Máxima": "8.2 Hp / 8500 RPM",
+        "Torque Máximo": "8.5 Nm / 8000 RPM",
+        "Transmisión": "4 Velocidades",
+        "Rendimiento": "20 km/L",
+        "Sistema de Arranque": "Eléctrico y pedal",
+        "Tanque": "3.7L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Doble amortiguador",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "70/90-17",
+        "Llanta Posterior": "80/90-17"
+      },
+      "Dimensiones": {
+        "Largo": "1898mm",
+        "Ancho": "712mm",
+        "Alto": "1083mm",
+        "Carga Útil": "125 kg",
+        "Peso Neto": "101 kg"
+      }
+    }
+  },
+   {
+    "id": "rt-250-4v-rojo-blanco",
+    "name": "RT 250 4 VÁLVULAS Rojo/Blanco",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/rt_250_rojo.webp",
+    "specs": {"cc": "250 cc", "hp": "18 HP", "trans": "6 vel."},
+    "price": "S/ 8,500",
+    "monthly": "Desde S/ 283/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Zongsen, Balanceado OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "125 km/H",
+        "Potencia Máxima": "18 Hp / 8000 RPM",
+        "Torque Máximo": "16 Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "20 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "90/90-21",
+        "Llanta Posterior": "100/100-18"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1150mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "rt-250-4v-azul-blanco",
+    "name": "RT 250 4 VÁLVULAS Azul/Blanco",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/rt_250_azul.webp",
+    "specs": {"cc": "250 cc", "hp": "18 HP", "trans": "6 vel."},
+    "price": "S/ 8,500",
+    "monthly": "Desde S/ 283/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Zongsen, Balanceado OHC",
+        "Cilindrada": "250cc 4 Válvulas",
+        "Velocidad Máxima": "125 km/H",
+        "Potencia Máxima": "18 Hp / 8000 RPM",
+        "Torque Máximo": "16 Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "20 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "90/90-21",
+        "Llanta Posterior": "100/100-18"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1150mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+  {
+    "id": "rt-200-azul-blanco",
+    "name": "RT 200 Azul/Blanco",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/rt_200.webp",
+    "specs": {"cc": "200 cc", "hp": "15 HP", "trans": "5 vel."},
+    "price": "S/ 6,900",
+    "monthly": "Desde S/ 230/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Zongsen, Balanceado OHC",
+        "Cilindrada": "200cc 2 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "15 Hp / 8000 RPM",
+        "Torque Máximo": "13Nm / 7500 RPM",
+        "Transmisión": "5 Velocidades",
+        "Rendimiento": "20 km/L",
+        "Sistema de Arranque": "Eléctrico y pedal",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aire"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras telescópicas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Tambor",
+        "Llanta Delantera": "90/90-21",
+        "Llanta Posterior": "100/100-18"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1150mm",
+        "Carga Útil": "145 kg",
+        "Peso Neto": "130 kg"
+      }
+    }
+  },
+
+  {
+    "id": "tt-300-2v-plomo",
+    "name": "TODO TERRENO 300 2 VÁLVULAS Plomo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_2v.webp",
+    "specs": {"cc": "300 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 9,200",
+    "monthly": "Desde S/ 307/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "22Hp / 8000 RPM",
+        "Torque Máximo": "20Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "33 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "tt-300-2v-blanco-naranja",
+    "name": "TODO TERRENO 300 2 VÁLVULAS Blanco/Naranja",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_2v_naranja.webp",
+    "specs": {"cc": "300 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 9,200",
+    "monthly": "Desde S/ 307/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "22Hp / 8000 RPM",
+        "Torque Máximo": "20Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "33 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "tt-300-2v-naranja",
+    "name": "TODO TERRENO 300 2 VÁLVULAS Naranja",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_2v_naranjav2.webp",
+    "specs": {"cc": "300 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 9,200",
+    "monthly": "Desde S/ 307/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "300cc 2 Válvulas",
+        "Velocidad Máxima": "130 km/H",
+        "Potencia Máxima": "22Hp / 8000 RPM",
+        "Torque Máximo": "20Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "33 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "14L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+
+  {
+    "id": "tt-250-blanco-naranja",
+    "name": "Todo terreno 250 blanco naranja",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_250.webp",
+    "specs": {"cc": "250 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 8,400",
+    "monthly": "Desde S/ 280/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 2 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "22Hp / 7500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "tt-250-plomo",
+    "name": "TODO TERRENO 250 Plomo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_250_gris.webp",
+    "specs": {"cc": "250 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 8,400",
+    "monthly": "Desde S/ 280/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 2 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "22Hp / 7500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  },
+  {
+    "id": "tt-250-negro-rojo",
+    "name": "TODO TERRENO 250 Negro/Rojo",
+    "category": "Todo Terreno",
+    "categoryFilter": "todo-terreno",
+    "badges": [{"text": "Nuevo", "class": "badge-red"}],
+    "image": "img/motos/MORA/todo_terreno_negro_rojo.webp",
+    "specs": {"cc": "250 cc", "hp": "22 HP", "trans": "6 vel."},
+    "price": "S/ 8,400",
+    "monthly": "Desde S/ 280/mes",
+    "fichaTecnica": {
+      "Motor": {
+        "Tipo de Motor": "Monocilíndrico 4T OHC",
+        "Cilindrada": "250cc 2 Válvulas",
+        "Velocidad Máxima": "120 km/H",
+        "Potencia Máxima": "22Hp / 7500 RPM",
+        "Torque Máximo": "18Nm / 7500 RPM",
+        "Transmisión": "6 Velocidades",
+        "Rendimiento": "30 km/L",
+        "Sistema de Arranque": "Eléctrico",
+        "Tanque": "12L",
+        "Enfriamiento": "Refrigerante por aceite"
+      },
+      "Chasis": {
+        "Suspensión Delantera": "Barras invertidas",
+        "Suspensión Posterior": "Monoshok",
+        "Frenos (Del/Pos)": "Disco / Disco",
+        "Llanta Delantera": "110/90-17",
+        "Llanta Posterior": "130/80-17"
+      },
+      "Dimensiones": {
+        "Largo": "2060mm",
+        "Ancho": "820mm",
+        "Alto": "1160mm",
+        "Carga Útil": "150 kg",
+        "Peso Neto": "132 kg"
+      }
+    }
+  }
+
+
+
+
+]

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <title>Motos Mora | Venta de Motos, Repuestos y Accesorios</title>
+
+  <meta name="description" content="Descubre el mejor catálogo de motos Todo Terreno, Pisteras, Urbanas y Scooters. Encuentra repuestos, accesorios y financiamiento en Motos Mora. ¡Siente el llamado!">
+  <meta name="keywords" content="venta de motos, motos todo terreno, motos pisteras, comprar moto lima, motos carabayllo, repuestos para motos, motos mora, trimotos electricas, taller de motos">
+  <meta name="author" content="Motos Mora">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Motos Mora | Catálogo Virtual">
+  <meta property="og:description" content="Explora nuestra línea de motos, solicita tu cotización y encuentra los mejores repuestos. Respaldo y garantía real.">
+  <meta property="og:image" content="https://tudominio.com/img/logo-mora.webp">
+  <meta property="og:url" content="https://tudominio.com">
+  <meta property="og:type" content="website">
+  
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo — Motos Mora</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogo.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="fullscreen-menu" id="fullMenu">
+  <div class="menu-close" id="closeMenu">&#x2715;</div>
+  <ul class="full-menu-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="catalogo.html">Catálogo</a></li>
+    <li><a href="index.html#servicios">Servicios</a></li>
+    <li><a href="postventa.html">Postventa</a></li>
+    <li><a href="index.html#distribuidores">Distribuidores</a></li>
+    <li><a href="index.html#contacto">Contacto</a></li>
+  </ul>
+</div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="img/motos/MOTORS MORA - LOGO_Mesa de trabajo 1 (1) (1).webp" alt="Logo Motos Mora" class="nav-logo-img">
+    <div>
+      <span class="logo-txt">MOTOS MORA</span>
+      <span class="logo-sub">Siente el llamado</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="catalogo.html" class="active">Catálogo</a></li>
+    <li><a href="index.html#servicios">Servicios</a></li>
+    <li><a href="postventa.html">Postventa</a></li>
+    <li><a href="index.html#distribuidores">Distribuidores</a></li>
+    <li><a href="index.html#contacto">Contacto</a></li>
+  </ul>
+  <a href="index.html#contacto" class="btn-nav">Cotizar</a>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<header class="catalog-header">
+  <div class="eyebrow">Catálogo de Modelos</div>
+  <h1 class="catalog-title">Encuentra tu <span>Máquina</span></h1>
+  <p class="catalog-subtitle">Explora nuestra línea completa. Filtra por categoría, precio y descubre la potencia que buscas.</p>
+</header>
+
+<div class="catalog-controls-wrap">
+  
+  <div style="max-width: 1300px; margin: 0 auto 15px; display: flex; justify-content: flex-end;">
+    <a href="partes.html" class="btn-sr-solid" style="background: var(--dark); color: #fff; text-decoration: none; padding: 10px 20px; font-family: 'Barlow Condensed'; font-weight: 800; font-size: 1rem; border-radius: 4px; display: inline-flex; align-items: center; gap: 8px;">
+      <i class="fa-solid fa-gear"></i> VER CATÁLOGO DE REPUESTOS Y ACCESORIOS →
+    </a>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+      <button class="filter-pill active" data-cat="todas">TODAS</button>
+      
+      <button class="filter-pill" data-cat="todo-terreno">TODO TERRENO</button>
+      
+      <button class="filter-pill" data-cat="adventure">ADVENTURE</button>
+      
+      
+      <button class="filter-pill" data-cat="calle">URBANAS</button>
+      
+      <button class="filter-pill" data-cat="scooter">SCOOTER</button>
+    
+    </div>
+
+    <div class="search-price-group">
+      <input type="text" class="search-input" id="searchInput" placeholder="Buscar modelo...">
+      <button class="search-btn" id="searchBtn">Buscar</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="results-bar"><span id="resultsCount"></span></div>
+
+<div class="catalog-section">
+  <div class="cat-grid" id="catGrid">
+    </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-txt">MOTOS MORA</span>
+      <span class="logo-sub">Siente el llamado · Arranca con respaldo real</span>
+      <p>Tu concesionaria de confianza en Puente Piedra, Lima. Más de 15 años en el mercado.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Categorías</h4>
+      <ul>
+        <li><a href="#" onclick="filterBy('pisteras')">Pisteras</a></li>
+        <li><a href="#" onclick="filterBy('adventure')">Adventure</a></li>
+        <li><a href="#" onclick="filterBy('scooter')">Scooter</a></li>
+        <li><a href="#" onclick="filterBy('electrica')">Eléctricas</a></li>
+        <li><a href="#" onclick="filterBy('todo-terreno')">Todo Terreno</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+51941934802">📞 +51 941 934 802</a></li>
+        <li><a href="index.html#contacto">📍 Puente Piedra, Lima</a></li>
+        <li><a href="https://wa.me/51941934802">💬 WhatsApp</a></li>
+        <li><a href="index.html">← Volver al inicio</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Motos Mora. Todos los derechos reservados.</span>
+    <a href="index.html">← Inicio</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/51941934802" class="whatsapp-float" target="_blank" aria-label="Escríbenos por WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="js/main.js"></script>
+<script src="js/catalogo.js"></script>
+</body>
+</html>

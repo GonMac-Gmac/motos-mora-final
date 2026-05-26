@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Libro de Reclamaciones — Motos Mora</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="img/motos/MOTORS MORA - LOGO_Mesa de trabajo 1 (1) (1).webp" alt="Logo Motos Mora" class="nav-logo-img">
+    <div>
+      <span class="logo-txt">MOTOS MORA</span>
+      <span class="logo-sub">Siente el llamado</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="catalogo.html">Catálogo</a></li>
+    <li><a href="index.html#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<header class="page-header" style="background: var(--dark); color: white; padding: 120px 5% 60px; text-align: center;">
+  <div class="eyebrow" style="color: var(--red); font-family: 'Barlow Condensed'; font-weight: 800; font-size: 1.2rem; letter-spacing: 2px;">ATENCIÓN AL CLIENTE</div>
+  
+  <img src="img/motos/MOTORS MORA - LOGO_Mesa de trabajo 1 (1) (1).webp" alt="Logo Motos Mora" style="width: 120px; margin: 20px auto; display: block;">
+
+  <h1 style="font-family: 'Barlow Condensed'; font-size: 4rem; font-weight: 900; text-transform: uppercase; margin-top: 10px;">Libro de Reclamaciones</h1>
+  <p style="font-family: 'Barlow'; color: #ccc; max-width: 600px; margin: 10px auto 0;">Conforme a lo establecido en el Código de Protección y Defensa del Consumidor de Perú, este establecimiento cuenta con un Libro de Reclamaciones Virtual.</p>
+</header>
+
+<div class="form-section" style="padding: 60px 5%; background: #f9f9f9;">
+  <div class="form-container">
+    
+    <form action="https://api.web3forms.com/submit" method="POST" class="reclamo-form">
+      
+      <input type="hidden" name="access_key" value="653a0e3b-3db9-436f-9d76-262416cbdd15">
+      
+      <input type="hidden" name="redirect" value="https://tudominio.com/exito.html">
+      <input type="hidden" name="subject" value="Nuevo Reclamo/Queja - Motos Mora">
+
+      <h3 class="form-title">1. Datos del Consumidor</h3>
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Nombres y Apellidos</label>
+          <input type="text" name="Nombre_Completo" required placeholder="Ej. Juan Pérez">
+        </div>
+        <div class="input-group">
+          <label>Tipo de Documento</label>
+          <select name="Tipo_Documento" required>
+            <option value="DNI">DNI</option>
+            <option value="CE">Carnet de Extranjería</option>
+            <option value="Pasaporte">Pasaporte</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>N° de Documento</label>
+          <input type="number" name="Numero_Documento" required placeholder="Número">
+        </div>
+        <div class="input-group">
+          <label>Teléfono / Celular</label>
+          <input type="tel" name="Telefono" required placeholder="Ej. 999 999 999">
+        </div>
+        <div class="input-group" style="grid-column: 1 / -1;">
+          <label>Correo Electrónico</label>
+          <input type="email" name="Email" required placeholder="tucorreo@ejemplo.com">
+        </div>
+        <div class="input-group" style="grid-column: 1 / -1;">
+          <label>Dirección (Distrito, Provincia, Departamento)</label>
+          <input type="text" name="Direccion" required placeholder="Ej. Carabayllo, Lima">
+        </div>
+      </div>
+
+      <h3 class="form-title" style="margin-top: 40px;">2. Detalle del Reclamo o Queja</h3>
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Tipo de Solicitud</label>
+          <select name="Tipo_Solicitud" required>
+            <option value="Reclamo">RECLAMO (Disconformidad relacionada al producto o servicio)</option>
+            <option value="Queja">QUEJA (Malestar o descontento respecto a la atención)</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Bien Contratado</label>
+          <select name="Bien_Contratado" required>
+            <option value="Producto">Producto (Moto, Repuesto, Accesorio)</option>
+            <option value="Servicio">Servicio (Mantenimiento, Taller)</option>
+          </select>
+        </div>
+        <div class="input-group" style="grid-column: 1 / -1;">
+          <label>Detalle de la Solicitud</label>
+          <textarea name="Detalle" rows="5" required placeholder="Describe aquí tu solicitud con el mayor detalle posible..."></textarea>
+        </div>
+        <div class="input-group" style="grid-column: 1 / -1;">
+          <label>Pedido del Consumidor</label>
+          <textarea name="Pedido" rows="3" required placeholder="¿Qué solicitas que hagamos al respecto?"></textarea>
+        </div>
+      </div>
+
+      <div class="checkbox-group" style="margin-top: 20px;">
+        <input type="checkbox" id="terms" name="Acepta_Terminos" required>
+        <label for="terms" style="font-size: 0.85rem; color: var(--gray);">Declaro que los datos consignados son correctos y fieles a la verdad. Acepto el tratamiento de mis datos personales para la gestión de este requerimiento.</label>
+      </div>
+
+      <button type="submit" class="btn-enviar-reclamo">ENVIAR RECLAMO</button>
+      
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-bottom">
+    <span>© 2026 Motos Mora. Todos los derechos reservados.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

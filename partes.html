@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Repuestos y Accesorios — Motos Mora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="img/motos/MOTORS MORA - LOGO_Mesa de trabajo 1 (1) (1).webp" alt="Logo Motos Mora" class="nav-logo-img">
+    <div>
+      <span class="logo-txt">MOTOS MORA</span>
+      <span class="logo-sub">Siente el llamado</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="catalogo.html">Catálogo de Motos</a></li>
+    <li><a href="partes.html" class="active">Repuestos</a></li>
+  </ul>
+</nav>
+
+<header class="catalog-header" style="padding: 120px 5% 40px; background: #f9f9f9;">
+  <div class="eyebrow" style="color: var(--blue);">Todo para tu moto</div>
+  <h1 class="catalog-title">Repuestos y <span>Accesorios</span></h1>
+  <p class="catalog-subtitle">Equipa tu máquina con las mejores piezas y mantén su rendimiento al máximo.</p>
+</header>
+
+<div class="catalog-controls-wrap">
+  <div style="max-width: 1300px; margin: 0 auto 15px; display: flex; justify-content: flex-end;">
+    <a href="catalogo.html" class="btn-sr-outline" style="background: var(--red); color: #fff; text-decoration: none; padding: 10px 20px; font-family: 'Barlow Condensed'; font-weight: 800; font-size: 1rem; border-radius: 4px;">
+      ← VOLVER A MOTOS
+    </a>
+  </div>
+  <div class="catalog-controls">
+    <div class="filter-bar" id="filterBarParts">
+      <button class="filter-pill active" data-cat="todas">TODOS</button>
+      <button class="filter-pill" data-cat="lubricantes">LUBRICANTES</button>
+      <button class="filter-pill" data-cat="llantas">LLANTAS</button>
+      <button class="filter-pill" data-cat="accesorios">ACCESORIOS</button>
+      <button class="filter-pill" data-cat="motor">MOTOR</button>
+    </div>
+    <div class="search-price-group">
+      <input type="text" class="search-input" id="searchParts" placeholder="Buscar repuesto...">
+    </div>
+  </div>
+</div>
+
+<div class="catalog-section">
+  <div class="cat-grid" id="partsGrid"></div>
+</div>
+
+<script src="js/partes.js"></script>
+</body>
+</html>

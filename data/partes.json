@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aceite-motul-7100",
+    "name": "Aceite Motul 7100 4T 20W50",
+    "category": "Lubricantes",
+    "image": "img/partes/aceite-motul.webp",
+    "desc": "Aceite 100% sintético con tecnología Ester. Máxima protección para el motor y la caja de cambios."
+  },
+  {
+    "id": "casco-cross",
+    "name": "Casco Motocross Pro Extreme",
+    "category": "Accesorios",
+    "image": "img/partes/casco.webp",
+    "desc": "Certificación DOT. Interior desmontable y lavable. Visera aerodinámica ajustable."
+  },
+  {
+    "id": "llanta-kenda",
+    "name": "Llanta Kenda Todo Terreno",
+    "category": "Llantas",
+    "image": "img/partes/llanta.webp",
+    "desc": "Medida 110/100-18. Diseñada para un agarre excepcional en trocha y pavimento."
+  }
+]
